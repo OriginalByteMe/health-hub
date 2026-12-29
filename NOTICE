@@ -1,0 +1,10 @@
+Health Hub
+Copyright 2026 OriginalByteMe
+https://github.com/OriginalByteMe/health-hub
+
+This product was created by OriginalByteMe. Under section 4 of the Apache
+License 2.0, copies and modified versions must keep this notice.
+
+Nutrition data in server/foods.json comes from the USDA National Nutrient
+Database for Standard Reference, Release 28, by the U.S. Department of
+Agriculture, Agricultural Research Service. It is in the public domain.

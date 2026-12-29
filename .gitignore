@@ -1,0 +1,10 @@
+node_modules/
+dist/
+# Your own health data and keys never belong in the repo
+data/
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+.DS_Store

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use Health Hub, please credit it as below.
+title: Health Hub
+type: software
+authors:
+  - alias: OriginalByteMe
+    website: https://github.com/OriginalByteMe
+repository-code: https://github.com/OriginalByteMe/health-hub
+license: Apache-2.0
